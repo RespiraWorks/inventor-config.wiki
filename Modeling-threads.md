@@ -1,8 +1,8 @@
-## Threads in Inventor
+# Threads in Inventor
 
 When you make threads in a hole, Inventor by default just makes a stand-in object that may be rendered as threads. This is fine for modeling existing parts, but if the intention is to make a 3d-printable object that has actual threads for inserting a bolt, a pneumatic fitting or a sensor, such a model will not produce the physical threads.
 
-### Installing threadModeler
+## Installing threadModeler
 
 To generate real threads in your models you need to install threadModeler. 
 
@@ -31,11 +31,11 @@ Note: if you cannot see the `c:\ProgramData` folder, go to `Control Panel`, then
 
 Additional note: It might still not appear in the navigation panel. In which case, go to `Tools->Add-Ins` and manually change the default mark `Blocked` to `Load Automatically`.
 
-### Using threadModeler
+## Using threadModeler
 
 You will find tutorials on how to use theadModeler on Youtube. The general gist is that you must model a hole using the **MAJOR** radius of the threads you intend to have. This is because threadModeler always builds threads out from the edges, rather than cutting them into the solid. If you use a smaller radius, you will have inadvertently "clogged up" the threads that will be generated. Inventor's "Hole" tool is notorious for doing whatever it wants to do. It is always safer to make your own sketch and extrude the hole to precisely the radius you need.
 
-#### Modeling tapered threads
+### Modeling tapered threads
 
 A special case of this is modeling tapered threads, such as NPT. You should create your own tapered hole using an initial diameter and pitch angle. You may want to look up thread definitions in the Inventor-supplied `threads.xls` or consult something like [this page](https://amesweb.info/Screws/NPT-Thread-Chart.aspx), which also links to a [calculator tool](https://amesweb.info/Screws/npt-thread-calculator.aspx) that provides more of the parameters defined in the drawing.
 
