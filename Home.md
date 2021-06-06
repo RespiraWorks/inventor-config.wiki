@@ -4,8 +4,8 @@ As we have gone about designing our components we have come across some common i
 
 If you are familiar with CAD but just new to Inventor itself, you may find the following useful:
 
-* [Naming variables](Naming-variables.md)
-* [Parametrizing across parts](Parameterizing-across-parts.md)
+* [Naming variables](Naming-variables)
+* [Parametrizing across parts](Parameterizing-across-parts)
 
 ## Things you will likely need
 
@@ -19,7 +19,7 @@ For how to configure the default template to use mm, read [this article](https:/
 
 ### Install threadModeler
 
-You may have to create in-model threads for interfacing custom 3d printed parts with hardware, pneumatic components or sensors. In this case, you may find it useful to install the threadModeler plugin. Read more about this (optional) step in [this guide](Modeling-threads.md).
+You may have to create in-model threads for interfacing custom 3d printed parts with hardware, pneumatic components or sensors. In this case, you may find it useful to install the threadModeler plugin. Read more about this (optional) step in [this guide](Modeling-threads).
 
 ### Enable Content Center
 
