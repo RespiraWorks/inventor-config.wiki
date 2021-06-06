@@ -1,6 +1,6 @@
 As we have gone about designing our components we have come across some common issues of how to make use of Inventor. This wiki constitutes a sort of evolving knowledge base of useful advice.
 
-## New to inventor?
+## New to Inventor?
 
 If you are familiar with CAD but just new to Inventor itself, you may find the following useful:
 
