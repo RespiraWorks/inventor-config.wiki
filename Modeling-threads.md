@@ -1,5 +1,3 @@
-# Threads in Inventor
-
 When you make threads in a hole, Inventor by default just makes a stand-in object that may be rendered as threads. This is fine for modeling existing parts, but if the intention is to make a 3d-printable object that has actual threads for inserting a bolt, a pneumatic fitting or a sensor, such a model will not produce the physical threads.
 
 ## Installing threadModeler
